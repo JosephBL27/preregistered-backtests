@@ -1,0 +1,22 @@
+[project]
+name = "preregistered-backtests"
+version = "0.2.0"
+description = "Frozen, tamper-evident forward tests; Sharpe ratios corrected for skew, fat tails and the number of trials; Hansen's SPA test; P&L at every fill from mid to natural."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.26", "scipy>=1.11", "pandas>=2.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "matplotlib>=3.8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["prereg"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
